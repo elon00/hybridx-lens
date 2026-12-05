@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hybridx_lens_reentrancy_blocked
+#print axioms hybridx_lens_underpaid_rejected
+#print axioms hybridx_lens_zero_owner_rejected
+#print axioms hybridx_lens_mint_preserves_cap
+#print axioms hybridx_lens_mint_conserves_supply_diff
+end LeanVerify
